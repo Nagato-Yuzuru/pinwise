@@ -45,9 +45,9 @@ repos:
         language: system
         types: [python]
         pass_filenames: false
-      - id: jactionlint
-        name: jactionlint
-        entry: uv run --frozen jactionlint
+      - id: arbitre
+        name: arbitre
+        entry: uv run --frozen arbitre
         language: system
         files: ^(\.github/workflows/|skill/templates/github-).*\.ya?ml$
       - id: pytest
