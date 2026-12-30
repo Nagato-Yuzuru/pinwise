@@ -6,9 +6,6 @@ requires-python = ">=3.14"
 exclude-newer = "0001-01-01T00:00:00Z" # This has no effect and is included for backwards compatibility when using relative exclude-newer values.
 exclude-newer-span = "P7D"
 
-[options.exclude-newer-package]
-jactionlint = "2026-10-14T16:00:00Z"
-
 [[package]]
 name = "annotated-types"
 version = "0.8.0"
@@ -16,6 +13,19 @@ source = { registry = "https://pypi.org/simple" }
 sdist = { url = "https://files.pythonhosted.org/packages/5f/56/a8120250d128bed162cd73c76d45f6ef9991f3e068f62a8ee060afa3104a/annotated_types-0.8.0.tar.gz", hash = "sha256:13b2beaad985e05e2d6407ee4c4f35590b11f8d693a258a561055cac8f64cab7", size = 15893, upload-time = "2026-07-23T20:16:13.995Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/99/91/8acff4f5e50511b911bbccb72b8628a49c68ce14148cd9f6431094859a90/annotated_types-0.8.0-py3-none-any.whl", hash = "sha256:f072f4d804ea359e4eaf198b1af7a8b0943881a87f31bb764f8bf219bb9419e0", size = 13427, upload-time = "2026-07-23T20:16:12.938Z" },
+]
+
+[[package]]
+name = "arbitre"
+version = "3.1.0"
+source = { registry = "https://pypi.org/simple" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/8a/39/a8b21e0b550ef2df2863e70e533ef13c74f688eeb00aba6e920b8fa01798/arbitre-3.1.0-py3-none-macosx_10_12_x86_64.whl", hash = "sha256:6ba73bbd4d37647a1febdb1a792a5c5f7472e2569d9ff862e6faaccd32aca78a", size = 9542934, upload-time = "2026-12-18T23:02:56.508Z" },
+    { url = "https://files.pythonhosted.org/packages/d4/32/0994e0d502c97510a72cd68004ba1a8ae6d97c20d0cb2e7d5b1cf4b6863b/arbitre-3.1.0-py3-none-macosx_11_0_arm64.whl", hash = "sha256:c12bb56fa8a6201a573dcdea5fb4958deecc52cad6a932300f014f1b052f53fe", size = 8597432, upload-time = "2026-12-18T23:02:59.148Z" },
+    { url = "https://files.pythonhosted.org/packages/a7/55/0d08d46d1d711d11e2f9887f709568bb6f0d91621eaa7fe0dd0451ca4188/arbitre-3.1.0-py3-none-manylinux_2_17_aarch64.whl", hash = "sha256:5ef5f56098bc9de5ad9729fae2e6f957a41f25cd0758e52014fd8d3e5a52073b", size = 8785762, upload-time = "2026-12-18T23:03:01.714Z" },
+    { url = "https://files.pythonhosted.org/packages/07/db/f69366791cae75b5730fe9cad10186029d6aed700b1efe3d982d3ed95236/arbitre-3.1.0-py3-none-manylinux_2_17_x86_64.whl", hash = "sha256:d05cdd668f9e2c4f9ab58ead12f74df6f48ee4edb5107c783abe7a3d04037b7a", size = 9740771, upload-time = "2026-12-18T23:03:03.994Z" },
+    { url = "https://files.pythonhosted.org/packages/63/06/5e7fd46ceea8a13255b455df357711d89498ae75e806f4d4cc98cccd398e/arbitre-3.1.0-py3-none-win_amd64.whl", hash = "sha256:10e89d78d318a824dea47f3d45d5a3cb69c3461d69564aa6867ee6abd261ba6e", size = 9119508, upload-time = "2026-12-18T23:03:06.346Z" },
+    { url = "https://files.pythonhosted.org/packages/42/c4/50454e789f925e3eb5e576f00acead20732aa6c245781ce3bf6918f4687f/arbitre-3.1.0-py3-none-win_arm64.whl", hash = "sha256:3186aceba75dc3f2beca9f407d6b0ddf7c796d8c9b3e57b8cc4aa35fbac6e74e", size = 8611448, upload-time = "2026-12-18T23:03:08.721Z" },
 ]
 
 [[package]]
@@ -81,19 +91,6 @@ wheels = [
 ]
 
 [[package]]
-name = "jactionlint"
-version = "2.2.0"
-source = { registry = "https://pypi.org/simple" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/4b/8f/4d66056f9d7f3cc79504424dbf8e1f191c88f456bef72844572c97af2ddc/jactionlint-2.2.0-py3-none-macosx_10_9_x86_64.whl", hash = "sha256:2da1fe02c67c72e1bc1dd799578a27596323ef5f734845c9131671a5db411782", size = 17632706, upload-time = "2026-10-14T15:55:12.783Z" },
-    { url = "https://files.pythonhosted.org/packages/f5/03/b2d6402adc765c1e826b30210ca7e691e4dbde5c35a537caf883c75c487b/jactionlint-2.2.0-py3-none-macosx_11_0_arm64.whl", hash = "sha256:c9f064198199081cc1c7bab1d09675563df35299926aca60b6d32d99e7252e1b", size = 16411955, upload-time = "2026-10-14T15:55:15.841Z" },
-    { url = "https://files.pythonhosted.org/packages/e6/e4/7d374fa368ded644317f9ea5fcbbdadffb02e49592b46c9225495ea27f49/jactionlint-2.2.0-py3-none-manylinux_2_17_aarch64.whl", hash = "sha256:caf4625794fdf1877d2b3843cff20bc7d6d29e1fc7bb68e8194d3810b7b6e671", size = 15997783, upload-time = "2026-10-14T15:55:18.79Z" },
-    { url = "https://files.pythonhosted.org/packages/a5/81/7ce5f912850a592ad38aab0f4806a925a59204e114f613e716892aac802e/jactionlint-2.2.0-py3-none-manylinux_2_17_x86_64.whl", hash = "sha256:4aafae7fc2b5901d77bb6c7777236311a136d76f329af6f10c5c21453b582bd7", size = 17312598, upload-time = "2026-10-14T15:55:22.137Z" },
-    { url = "https://files.pythonhosted.org/packages/ee/c2/d39e76936b07600876f37d38700e27d6d12729f3f626bacdd77e7f1de686/jactionlint-2.2.0-py3-none-win_amd64.whl", hash = "sha256:93da04a956690dd36bd6a5b2028eeec8d2db506af51560ac3d67c3546a5ded9d", size = 17817782, upload-time = "2026-10-14T15:55:25.57Z" },
-    { url = "https://files.pythonhosted.org/packages/35/0b/83b3fd62e1d97c428ab1d234e2581ec9dcfaaf09391d1009a8d917811dfa/jactionlint-2.2.0-py3-none-win_arm64.whl", hash = "sha256:027d5c6426c97a1a72b03e2f3ae5693bccb6798979496d260e15829a33559828", size = 16277171, upload-time = "2026-10-14T15:55:28.637Z" },
-]
-
-[[package]]
 name = "jsonschema"
 version = "4.26.0"
 source = { registry = "https://pypi.org/simple" }
@@ -142,8 +139,8 @@ dependencies = [
 
 [package.dev-dependencies]
 dev = [
+    { name = "arbitre" },
     { name = "git-cliff" },
-    { name = "jactionlint" },
     { name = "jsonschema" },
     { name = "prek" },
     { name = "pytest" },
@@ -161,8 +158,8 @@ requires-dist = [
 
 [package.metadata.requires-dev]
 dev = [
+    { name = "arbitre", specifier = ">=3.1.0" },
     { name = "git-cliff", specifier = ">=2.14.2" },
-    { name = "jactionlint", specifier = ">=2.2.0" },
     { name = "jsonschema", specifier = ">=4.26.0" },
     { name = "prek", specifier = ">=0.5.5" },
     { name = "pytest", specifier = ">=9.1.1" },

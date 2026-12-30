@@ -24,7 +24,7 @@ include = ["src", "tests"]
 [dependency-groups]
 dev = [
   "git-cliff>=2.14.2",
-  "jactionlint>=2.2.0",
+  "arbitre>=3.1.0",
   "jsonschema>=4.26.0",
   "prek>=0.5.5",
   "pytest>=9.1.1",
@@ -95,5 +95,3 @@ testpaths = ["tests"]
 
 [tool.uv]
 required-version = ">=0.13"
-# jactionlint 2.2.0 is its first PyPI upload. A fixed date admits only that release before the cooldown ends.
-exclude-newer-package = { jactionlint = "2026-10-14T16:00:00Z" }
